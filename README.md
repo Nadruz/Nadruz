@@ -9,8 +9,6 @@
 <br>
 ˖ ࣪⊹ Currently focused on **Data Analysis** ˖ ࣪⊹
 <br>
-˖ ࣪⊹ Data & BI intern at **Grupo Vizcaya** ˖ ࣪⊹
-<br>
 ˖ ࣪⊹ Analyzing data, building **dashboards** and visualizations ˖ ࣪⊹
 <br>
 ˖ ࣪⊹ Working with **Python** (Pandas, NumPy, Openpyxl), **SQL** and **Power BI** ˖ ࣪⊹
